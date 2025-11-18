@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - STATIC_OUTPUT=/tmp/creative_outputs
+  # gpu-worker: placeholder - configure with GPU image & volumes for models
+  #  gpu-worker:
+  #    build: ./backend
+  #    runtime: nvidia
+  #    environment:
+  #      - CUDA_VISIBLE_DEVICES=0
